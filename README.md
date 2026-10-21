@@ -330,7 +330,7 @@ You can use this, modify it, sell it, or build products with it. No credit requi
 
 ## 👤 Author
 
-**Ashar Iftikhar** — Full Stack Developer & Automation Builder
+[**Ashar Iftikhar**](https://github.com/ashariftikhar) ([`@ashariftikhar`](https://github.com/ashariftikhar/AsharIftikhar)) — Full Stack Developer & Automation Builder
 
 I build web applications, automation systems, and digital experiences that solve real problems and drive real results.
 
